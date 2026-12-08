@@ -1,0 +1,37 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Anonymous function never returns float so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: src/Filament/Resources/TutorialProjects/TutorialProjectResource.php
+
+		-
+			message: '#^Anonymous function never returns null so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: src/Filament/Resources/TutorialProjects/TutorialProjectResource.php
+
+		-
+			message: '#^Access to an undefined property Custom\\Modules\\Tutorial\\Models\\TutorialCheckpoint\:\:\$title\.$#'
+			identifier: property.notFound
+			count: 1
+			path: src/Models/TutorialCheckpoint.php
+
+		-
+			message: '#^Access to an undefined property Custom\\Modules\\Tutorial\\Models\\TutorialTicket\:\:\$project_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: src/Models/TutorialTicket.php
+
+		-
+			message: '#^Access to an undefined property Custom\\Modules\\Tutorial\\Models\\TutorialProject\:\:\$created_by\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/Policies/TutorialProjectPolicy.php
+
+		-
+			message: '#^Access to an undefined property Custom\\Modules\\Tutorial\\Models\\TutorialTicket\:\:\$created_by\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/Policies/TutorialTicketPolicy.php
