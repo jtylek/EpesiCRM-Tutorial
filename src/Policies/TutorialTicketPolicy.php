@@ -10,7 +10,7 @@ class TutorialTicketPolicy
 {
     public function viewAny(User $user): bool
     {
-        return $user->hasAnyRole(['super_admin', 'manager', 'employee']);
+        return $user->hasAnyRole(['super_admin', 'manager', ...User::EMPLOYEE_ROLES]);
     }
 
     public function view(User $user, TutorialTicket $record): bool
