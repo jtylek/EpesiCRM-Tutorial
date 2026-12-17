@@ -4,6 +4,7 @@ namespace Custom\Modules\Tutorial\Filament\Resources\TutorialProjects;
 
 use Custom\Modules\Tutorial\Filament\Resources\TutorialTickets\TutorialTicketResource;
 use Custom\Modules\Tutorial\Models\TutorialTicket;
+use Epesi\Modules\RecordBrowser\Filament\Concerns\TranslatesRelationManagerLabels;
 use Filament\Actions\Action;
 use Filament\Actions\CreateAction;
 use Filament\Actions\ViewAction;
@@ -15,6 +16,8 @@ use Filament\Tables\Table;
 /** Relationship-based addon: Filament scopes all rows and creates by project. */
 class TutorialTicketsRelationManager extends RelationManager
 {
+    use TranslatesRelationManagerLabels;
+
     protected static string $relationship = 'tickets';
 
     protected static ?string $title = 'Tickets';
