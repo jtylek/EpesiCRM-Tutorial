@@ -14,8 +14,8 @@
         "main"
     ],
     "requires": [
-        "epesi/platform",
-        "epesi/recordbrowser",
+        "epesi/platform ^1.3",
+        "epesi/recordbrowser ^1.0",
         "epesi/commondata",
         "epesi/currencies",
         "epesi/crm-contacts",

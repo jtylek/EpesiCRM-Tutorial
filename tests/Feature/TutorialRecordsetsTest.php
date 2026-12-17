@@ -44,7 +44,7 @@ class TutorialRecordsetsTest extends TestCase
     {
         $this->assertSame(TutorialProject::class, TutorialTicket::query()->getModel()->project()->getRelated()::class);
         $this->assertSame([TutorialTicketsRelationManager::class], TutorialProjectResource::addons());
-        $this->assertContains('epesi/recordbrowser', json_decode(file_get_contents(dirname(__DIR__, 2).'/module.json'), true)['requires']);
+        $this->assertContains('epesi/recordbrowser', array_map(fn (string $entry): string => explode(' ', $entry)[0], json_decode(file_get_contents(dirname(__DIR__, 2).'/module.json'), true)['requires']));
         $this->assertNotEmpty(TutorialTicketResource::fields());
     }
 
