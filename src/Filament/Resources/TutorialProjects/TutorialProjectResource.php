@@ -2,12 +2,12 @@
 
 namespace Custom\Modules\Tutorial\Filament\Resources\TutorialProjects;
 
-use App\Models\User;
 use BackedEnum;
 use Custom\Modules\Tutorial\Models\TutorialCheckpoint;
 use Custom\Modules\Tutorial\Models\TutorialProject;
 use Epesi\Modules\CRM\Companies\Models\Company;
 use Epesi\Modules\CRM\Contacts\Models\Contact;
+use Epesi\Modules\Platform\Facades\Users;
 use Epesi\Modules\RecordBrowser\Models\Address;
 use Epesi\Modules\RecordBrowser\Models\EmailAddress;
 use Epesi\Modules\RecordBrowser\Models\OnlineAccount;
@@ -41,7 +41,7 @@ class TutorialProjectResource extends RecordsetResource
             Field::select('phase', ['discovery' => 'Discovery', 'delivery' => 'Delivery']),
             Field::multiselect('channels', ['email' => 'E-mail', 'chat' => 'Chat', 'phone' => 'Phone']),
             Field::commonData('groups', 'Tutorial_ProjectGroups', multiple: true),
-            Field::relation('owner_id', User::class)->label('Owner')->titleAttribute('name'),
+            Field::relation('owner_id', Users::model())->label('Owner')->titleAttribute('name'),
             Field::relations('watchers', Contact::class)->label('Watchers'),
             Field::file('file', multiple: false),
             Field::file('files'),

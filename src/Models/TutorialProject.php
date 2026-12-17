@@ -2,8 +2,8 @@
 
 namespace Custom\Modules\Tutorial\Models;
 
-use App\Models\User;
 use Epesi\Modules\CRM\Contacts\Models\Contact;
+use Epesi\Modules\Platform\Facades\Users;
 use Epesi\Modules\RecordBrowser\Files\StoredFileIds;
 use Epesi\Modules\RecordBrowser\Models\Concerns\HasCustomFields;
 use Epesi\Modules\RecordBrowser\Models\Concerns\HasRecordAuthors;
@@ -51,7 +51,7 @@ class TutorialProject extends Model
 
     public function owner(): BelongsTo
     {
-        return $this->belongsTo(User::class);
+        return $this->belongsTo(Users::model());
     }
 
     public function customer(): MorphTo
