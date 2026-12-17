@@ -3,7 +3,7 @@
     "name": "Epesi Developer Tutorial",
     "description": "A free developer tutorial demonstrating RecordBrowser fields, collections, history and parent-child addons.",
     "version": "1.0.0",
-    "epesi_core": "^3.0",
+    "epesi_core": "^3.0.2",
     "category": "Developer tools",
     "icon": "heroicon-o-academic-cap",
     "namespace": "Custom\\Modules\\Tutorial\\",
