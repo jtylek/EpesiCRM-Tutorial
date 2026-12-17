@@ -2,7 +2,7 @@
 
 namespace Custom\Modules\Tutorial\Models;
 
-use App\Enums\RecordPermission;
+use Epesi\Modules\RecordBrowser\Enums\RecordPermission;
 use Epesi\Modules\RecordBrowser\Models\Concerns\HasCustomFields;
 use Epesi\Modules\RecordBrowser\Models\Concerns\HasOwnershipVisibility;
 use Illuminate\Database\Eloquent\Builder;

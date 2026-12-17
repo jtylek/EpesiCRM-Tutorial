@@ -2,10 +2,10 @@
 
 namespace Custom\Modules\Tutorial\Filament\Resources\TutorialTickets;
 
-use App\Enums\RecordPermission;
 use BackedEnum;
 use Custom\Modules\Tutorial\Models\TutorialProject;
 use Custom\Modules\Tutorial\Models\TutorialTicket;
+use Epesi\Modules\RecordBrowser\Enums\RecordPermission;
 use Epesi\Modules\RecordBrowser\Recordset\Field;
 use Epesi\Modules\RecordBrowser\Recordset\RecordsetResource;
 use Filament\Support\Icons\Heroicon;
